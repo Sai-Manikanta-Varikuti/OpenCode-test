@@ -1,0 +1,13 @@
+{
+  "name": "opencode-test",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Knowledge folder store with case-insensitive sibling-name uniqueness (work item QAK01-1).",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
